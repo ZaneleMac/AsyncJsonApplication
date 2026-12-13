@@ -20,10 +20,8 @@ A C# console application that fetches todo items from the public [JSONPlaceholde
    ```bash
    git clone https://github.com/ZaneleMac/AsyncJsonApplication.git
    cd AsyncJsonApplication
-<<<<<<< HEAD
-=======
+
 
 ## Explaination of When Async is Useful and When It Is Not Useful
 
 Asynchronous programming  is most useful when a program spends time waiting on external I/O-bound work—such as calling a web API, reading or writing files, or querying a database—because it releases the current thread while waiting instead of blocking it, allowing applications to stay responsive, cancel or time out in-flight work cleanly with a CancellationToken, and run independent operations concurrently (such as with Task.WhenAll). By contrast, it is usually unnecessary for purely in-memory or CPU-bound work (like simple calculations, string formatting, or sorting small local collections), trivial pass-through methods that simply return an existing Task without needing extra try/catch or using logic, or small single-user scripts where brief blocking has no real impact on responsiveness, throughput, or cancellation.
->>>>>>> a1ab1668d1c0dd111be2888beef487b18bc0a27f
