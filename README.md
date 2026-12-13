@@ -19,4 +19,4 @@ A C# console application that fetches todo items from the public [JSONPlaceholde
 1. **Clone the repository**:
    ```bash
    git clone https://github.com/ZaneleMac/AsyncJsonApplication.git
-   cd JsonPlaceholderTodoCli
+   cd AsyncJsonApplication
