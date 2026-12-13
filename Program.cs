@@ -48,11 +48,15 @@ internal static class Program
         {
             Console.WriteLine("Request timed out before completing.");
         }
-        catch (HttpRequestException ex)
+        catch (HttpRequestException e)
         {
-            Console.WriteLine($"Request failed: {ex.Message}");
+            Console.WriteLine($"Request failed: {e.Message}");
         }
-        
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Unexpected error: {ex.Message}");
+        }
+
     }
 
     private static async Task<TodoItem?> GetTodoByIdAsync(
